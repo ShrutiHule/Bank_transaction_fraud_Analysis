@@ -6,6 +6,28 @@ This project focuses on analysing banking transaction data using Python Pandas a
 
 The objective is to understand banking transaction performance, identify fraudulent transaction patterns and analyse customer KYC compliance through interactive dashboards.
 
+## 📊 Project Dashboards
+
+### 1. Transaction Overview
+
+![Transaction Overview](Dashboard_screenshort/Transaction_overview.png)
+
+### 2. Fraud & Risk Analysis
+
+![Fraud Risk Analysis](Dashboard_screenshort/fraud_risk%20analysis.png)
+
+### 3. KYC Analysis
+
+![KYC Analysis](Dashboard_screenshort/KYC%20analysis.png)
+
+---
+
+### Live Interactive Dashboard
+
+Explore the interactive Tableau dashboards here:
+
+[View Interactive Dashboards on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+
 ## Tools & Technologies
 
 - Python
